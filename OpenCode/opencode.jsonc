@@ -8,6 +8,14 @@
         "provider": "random"
     },
     "plugins": ["@cortexkit/opencode-magic-context@latest"],
+    "permission": {
+        "edit": {
+            "*": "allow"
+        },
+        "write": {
+            "*": "ask"
+        }
+    },
     "providers": {
         "ollama": {
             "name": "Ollama",
