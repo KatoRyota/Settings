@@ -42,5 +42,27 @@
     {
         "key": "ctrl+numpad0",
         "command": "-workbench.action.zoomReset"
+    },
+    {
+        "key": "ctrl+shift+alt+w",
+        "command": "opened-editors.openedEditors"
+    },
+    {
+        "key": "ctrl+shift+alt+q",
+        "command": "workbench.action.toggleSidebarVisibility",
+        "when": "!layoutMode"
+    },
+    {
+        "key": "ctrl+b",
+        "command": "-workbench.action.toggleSidebarVisibility",
+        "when": "!layoutMode"
+    },
+    {
+        "key": "ctrl+shift+alt+e",
+        "command": "workbench.action.togglePanel"
+    },
+    {
+        "key": "ctrl+j",
+        "command": "-workbench.action.togglePanel"
     }
 ]

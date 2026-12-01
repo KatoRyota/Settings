@@ -695,7 +695,6 @@
     "workbench.editor.tabActionCloseVisibility": false,
     "workbench.iconTheme": "vscode-icons",
     "workbench.activityBar.location": "top",
-    "workbench.tree.enableStickyScroll": false,
     "workbench.tree.renderIndentGuides": "always",
     "workbench.startupEditor": "none",
     "problems.visibility": false,
@@ -712,7 +711,7 @@
     "terminal.integrated.sendKeybindingsToShell": true,
     "terminal.integrated.stickyScroll.enabled": false,
     "terminal.integrated.mouseWheelZoom": true,
-    "terminal.integrated.fontSize": 12,
+    "terminal.integrated.fontSize": 10,
     "terminal.integrated.enableMultiLinePasteWarning": "never",
     "npm.exclude": "",
     "[plaintext]": {
