@@ -3,12 +3,14 @@
     "language": "ja",
     "historian": {
         "opencode": {
-            "model": "ollama/gemma4:e2b"
+            "model": "ollama/gemma4:latest",
+            "variant": "nothink"
         }
     },
     "dreamer": {
         "opencode": {
-            "model": "ollama/gemma4:e2b"
+            "model": "ollama/gemma4:latest",
+            "variant": "nothink"
         }
     }
 }
