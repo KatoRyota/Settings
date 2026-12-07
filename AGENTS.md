@@ -4,20 +4,17 @@
 - まず `README*`、ルートマニフェスト、ワークスペース設定、ロックファイルを読む。
 - 次にビルド・テスト・リンティング・フォーマッター・型チェック・コード生成設定、CIワークフロー、pre-commit/タスクランナー。
 - 既存の指示ファイル (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules/`, `.cursorrules`, `.github/copilot-instructions.md`) も確認。
-- アーキテクチャ不明なら代表的なコードファイル（システム構成を説明するファイル）を少数選んで inspect する。
+- アーキテクチャ不明なら代表的なコードファイル（システム構成を説明するファイル）を少数選んで inspect。
 
 ### 高信号事実
 - 開発コマンドは正確に記述する（例: `git commit -m "変更内容の分析を含む日本語文"`）。
-- Tampermonkey スクリプト (`Chrome/Auto_Scroll_Search-like_Finder_for_Tampermonkey-8.3.0.js`) からテストの一件実行方法。
 - CopyQ 各 `.ini` ファイル。
-- モノレポ構造：`VSCode/settings.json`、`VSCode/keybindings.json`、`CopyQ/*.ini` が独立したスクリプト集合。
-- リリースは `scripts/release.sh VERSION` で。
-- Rust バイナリ・TypeScript プラグインのビルド手順は文書にあるが、現地のビルドコマンドは把握していないため「ビルドしてからコミット」を実行する必要がある。
+- モノレポ構造: `VSCode/settings.json`、`VSCode/keybindings.json`、`CopyQ/*.ini` が独立スクリプト集合。
+- リリースは `scripts/release.sh VERSION`（INI 形式 `[Command]=Command=...`）を実行。`scripts/release.sh` はまだ作成されていないので注意。
 
 ### 開発・リリース
-- 修正後、Rust バイナリと TypeScript プラグインをビルドしてからコミット。
-- リリースは `scripts/release.sh VERSION` を実行（`VERSION` 引数でバージョン番号を渡す）。
-- `git commit -m "詳細な変更内容の分析を含む日本語文"` を必ず使用（外部エディタ待機タイムアウト防止）。
+- ビルド後 `git commit -m "変更内容の分析を含む日本語文"` を必ず。
+- リリースは `scripts/release.sh VERSION` で実行（`VERSION` 引数でバージョン番号を渡す）。
 
 ### コマンド形式
 - すべてのスクリプトは INI 形式 `[Command]`, `Command=...` に準拠（Rule #21）。
@@ -50,7 +47,7 @@
 - `-m` フラグ必須、変更内容の分析を本文に含める（Rule #60, #88）。日本語で書かせる。
 
 ### テスト・インフラ
-- リンクされたサービス・スナップショットは不明（高コストな統合テストスイートは避ける）。外セ션でベンチマークランナーを実行（Rule #29: 外セ션でベンチマークランナーを実行）。
+- リンクされたサービス・スナップショットは不明（高コストな統合テストスイートは避ける）。外セ션でベンチマークランナーを実行（Rule #29）。
 
 ### 監視
 - 外部ネットワーク障害時はローカルアプリ/LLM ログにヒントがない場合、プロキシー/ホストインフラに限定して調査（Rule #67）。
