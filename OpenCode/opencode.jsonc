@@ -1,0 +1,55 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "websearch": {
+        "provider": "random"
+    },
+    "compaction": {
+        "auto": false,
+        "background": false,
+        "keep": { "tokens": 24000 },
+        "buffer": "20%"
+    },
+    "plugins": ["@cortexkit/opencode-magic-context@latest"],
+    "policies": [
+        { "action": "tool.use", "resource": "*", "effect": "allow" },
+        { "action": "provider.use", "resource": "*", "effect": "allow" },
+        { "action": "integration.use", "resource": "*", "effect": "allow" },
+        { "action": "integration.connect", "resource": "*", "effect": "allow" },
+        { "action": "websearch.use", "resource": "*", "effect": "allow" },
+        { "action": "mcp.use", "resource": "*", "effect": "allow" },
+        { "action": "skill.use", "resource": "*", "effect": "allow" },
+        { "action": "plugin.use", "resource": "*", "effect": "allow" }
+    ],
+    "permission": [
+        { "action": "read", "resource": "*", "effect": "ask" },
+        { "action": "edit", "resource": "*", "effect": "ask" },
+        { "action": "glob", "resource": "*", "effect": "ask" },
+        { "action": "grep", "resource": "*", "effect": "ask" },
+        { "action": "shell", "resource": "*", "effect": "ask" },
+        { "action": "subagent", "resource": "*", "effect": "ask" },
+        { "action": "skill", "resource": "*", "effect": "ask" },
+        { "action": "question", "resource": "*", "effect": "ask" },
+        { "action": "webfetch", "resource": "*", "effect": "ask" },
+        { "action": "websearch", "resource": "*", "effect": "ask" },
+        { "action": "generate_image", "resource": "*", "effect": "ask" },
+        {
+            "action": "opencode_list_mcp_resources",
+            "resource": "*",
+            "effect": "ask"
+        },
+        {
+            "action": "opencode_read_mcp_resource",
+            "resource": "*",
+            "effect": "ask"
+        },
+        { "action": "execute", "resource": "*", "effect": "ask" }
+    ],
+    "providers": {
+        "ollama": {
+            "settings": {
+                "headerTimeout": 600000,
+                "chunkTimeout": false
+            }
+        }
+    }
+}
