@@ -71,11 +71,11 @@
     },
     {
         "key": "ctrl+shift+alt+right",
-        "command": "workbench.action.navigateForwardInEditLocations"
+        "command": "-cursorColumnSelectRight",
+        "when": "textInputFocus"
     },
     {
         "key": "ctrl+shift+alt+right",
-        "command": "-cursorColumnSelectRight",
-        "when": "textInputFocus"
+        "command": "workbench.action.navigateForwardInEditLocations"
     }
 ]
