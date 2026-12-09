@@ -1,24 +1,28 @@
 [
     {
-        "key": "ctrl+shift+alt+p",
-        "command": "workbench.action.evenEditorWidths"
+        "key": "ctrl+shift+alt+q",
+        "command": "workbench.action.toggleSidebarVisibility",
+        "when": "!layoutMode"
     },
     {
-        "key": "ctrl+shift+alt+o",
-        "command": "行の位置: トップ 【Ctrl+F14】"
+        "key": "ctrl+shift+alt+w",
+        "command": "opened-editors.openedEditors"
+    },
+    {
+        "key": "ctrl+shift+alt+e",
+        "command": "workbench.action.togglePanel"
     },
     {
         "key": "ctrl+shift+alt+i",
         "command": "行の位置: センター 【Ctrl+F15】"
     },
     {
-        "key": "ctrl+shift+alt+oem_5",
-        "command": "editor.action.toggleColumnSelection"
+        "key": "ctrl+shift+alt+o",
+        "command": "行の位置: トップ 【Ctrl+F14】"
     },
     {
-        "key": "shift+alt+f",
-        "command": "-extension.copyReferenceWithFormat",
-        "when": "editorTextFocus"
+        "key": "ctrl+shift+alt+p",
+        "command": "workbench.action.evenEditorWidths"
     },
     {
         "key": "ctrl+shift+alt+oem_4",
@@ -31,48 +35,16 @@
         "when": "terminalFocus"
     },
     {
+        "key": "ctrl+shift+alt+oem_5",
+        "command": "editor.action.toggleColumnSelection"
+    },
+    {
         "key": "ctrl+shift+alt+oem_6",
         "command": "workbench.action.zoomReset"
     },
     {
-        "key": "ctrl+numpad0",
-        "command": "-workbench.action.zoomReset"
-    },
-    {
-        "key": "ctrl+shift+alt+w",
-        "command": "opened-editors.openedEditors"
-    },
-    {
-        "key": "ctrl+shift+alt+q",
-        "command": "workbench.action.toggleSidebarVisibility",
-        "when": "!layoutMode"
-    },
-    {
-        "key": "ctrl+b",
-        "command": "-workbench.action.toggleSidebarVisibility",
-        "when": "!layoutMode"
-    },
-    {
-        "key": "ctrl+shift+alt+e",
-        "command": "workbench.action.togglePanel"
-    },
-    {
-        "key": "ctrl+j",
-        "command": "-workbench.action.togglePanel"
-    },
-    {
-        "key": "ctrl+shift+alt+left",
-        "command": "-cursorColumnSelectLeft",
-        "when": "textInputFocus"
-    },
-    {
         "key": "ctrl+shift+alt+left",
         "command": "workbench.action.navigateBackInEditLocations"
-    },
-    {
-        "key": "ctrl+shift+alt+right",
-        "command": "-cursorColumnSelectRight",
-        "when": "textInputFocus"
     },
     {
         "key": "ctrl+shift+alt+right",
@@ -85,6 +57,34 @@
     {
         "key": "ctrl+shift+alt+down",
         "command": "workbench.action.navigateForwardInNavigationLocations"
+    },
+    {
+        "key": "ctrl+shift+alt+right",
+        "command": "-cursorColumnSelectRight",
+        "when": "textInputFocus"
+    },
+    {
+        "key": "ctrl+j",
+        "command": "-workbench.action.togglePanel"
+    },
+    {
+        "key": "ctrl+shift+alt+left",
+        "command": "-cursorColumnSelectLeft",
+        "when": "textInputFocus"
+    },
+    {
+        "key": "ctrl+b",
+        "command": "-workbench.action.toggleSidebarVisibility",
+        "when": "!layoutMode"
+    },
+    {
+        "key": "ctrl+numpad0",
+        "command": "-workbench.action.zoomReset"
+    },
+    {
+        "key": "shift+alt+f",
+        "command": "-extension.copyReferenceWithFormat",
+        "when": "editorTextFocus"
     },
     {
         "key": "ctrl+shift+alt+up",
