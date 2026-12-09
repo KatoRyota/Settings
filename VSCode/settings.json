@@ -685,8 +685,6 @@
         }
     },
     "favorites.dataLocation": "c:\\Users\\kator\\AppData\\Roaming\\Code\\User\\favorites.user",
-    "favorites.disablePreviewWarning": true,
-    "favorites.showListSeparator": false,
     "githd.editor.disabled": true,
     "githd.blameView.enabled": "disabled",
     "githd.logView.expressMode": true,
@@ -740,7 +738,7 @@
     "editor.copyWithSyntaxHighlighting": false,
     "editor.mouseWheelZoom": true,
     "search.showLineNumbers": true,
-    "problems.visibility": true,
+    "problems.visibility": false,
     "git.autofetch": true,
     "git.pruneOnFetch": true,
     "git.openRepositoryInParentFolders": "never",
