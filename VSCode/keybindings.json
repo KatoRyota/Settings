@@ -77,5 +77,43 @@
     {
         "key": "ctrl+shift+alt+right",
         "command": "workbench.action.navigateForwardInEditLocations"
+    },
+    {
+        "key": "ctrl+shift+alt+up",
+        "command": "workbench.action.navigateBackInNavigationLocations"
+    },
+    {
+        "key": "ctrl+shift+alt+down",
+        "command": "workbench.action.navigateForwardInNavigationLocations"
+    },
+    {
+        "key": "ctrl+shift+alt+up",
+        "command": "-markdown.editor.copyLinesUp",
+        "when": "false"
+    },
+    {
+        "key": "ctrl+shift+alt+up",
+        "command": "-cursorColumnSelectUp",
+        "when": "textInputFocus"
+    },
+    {
+        "key": "ctrl+shift+alt+down",
+        "command": "-markdown.editor.copyLinesDown",
+        "when": "false"
+    },
+    {
+        "key": "ctrl+shift+alt+down",
+        "command": "-cursorColumnSelectDown",
+        "when": "textInputFocus"
+    },
+    {
+        "key": "ctrl+k oem_plus",
+        "command": "-workbench.action.evenEditorWidths",
+        "when": "editorPartMultipleEditorGroups"
+    },
+    {
+        "key": "ctrl+shift+alt+o",
+        "command": "-workbench.action.terminal.chat.focusMostRecentChatTerminalOutput",
+        "when": "inChat"
     }
 ]
