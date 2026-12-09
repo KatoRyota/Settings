@@ -6,7 +6,7 @@
     },
     {
         "key": "ctrl+shift+alt+w",
-        "command": "opened-editors.openedEditors"
+        "command": "workbench.action.showAllEditors"
     },
     {
         "key": "ctrl+shift+alt+e",
@@ -115,5 +115,9 @@
         "key": "ctrl+shift+alt+o",
         "command": "-workbench.action.terminal.chat.focusMostRecentChatTerminalOutput",
         "when": "inChat"
+    },
+    {
+        "key": "ctrl+k ctrl+p",
+        "command": "-workbench.action.showAllEditors"
     }
 ]
