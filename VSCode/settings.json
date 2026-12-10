@@ -730,6 +730,7 @@
     "workbench.activityBar.location": "top",
     "workbench.tree.renderIndentGuides": "always",
     "workbench.startupEditor": "none",
+    "files.restoreUndoStack": false,
     "editor.minimap.enabled": false,
     "editor.renderWhitespace": "all",
     "editor.showFoldingControls": "always",
