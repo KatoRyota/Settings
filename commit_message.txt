@@ -1,0 +1,3 @@
+VSCode/settings.json: アンドゥスタックの復元動作を無効化
+
+files.restoreUndoStack の設定を false に変更しました。これにより、予期しないアンドゥスタックの復元を防ぎ、設定の動作をより安定させます。
