@@ -685,13 +685,9 @@
         }
     },
     "favorites.dataLocation": "c:\\Users\\kator\\AppData\\Roaming\\Code\\User\\favorites.user",
-    "githd.editor.disabled": true,
     "githd.blameView.enabled": "disabled",
     "githd.logView.expressMode": true,
     "githd.logView.displayExpressStatus": false,
-    "prettier.tabWidth": 4,
-    "prettier.trailingComma": "none",
-    "markdown.extension.list.indentationSize": "inherit",
     "markdowntable.showMenu.csvToTable": true,
     "java.jdt.ls.java.home": "C:\\Java\\openJdk-25",
     "gremlins.characters": {
@@ -702,10 +698,6 @@
             "level": "none"
         }
     },
-    "SQL-Formatter-VSCode.dialect": "plsql",
-    "SQL-Formatter-VSCode.ignoreTabSettings": true,
-    "SQL-Formatter-VSCode.tabSizeOverride": 4,
-    "SQL-Formatter-VSCode.linesBetweenQueries": 2,
     "sqldeveloper.database.nls.language": "JAPANESE",
     "sqldeveloper.database.nls.dateLanguage": "JAPANESE",
     "sqldeveloper.database.nls.sort": "JAPANESE_M",
@@ -713,14 +705,8 @@
     "sqldeveloper.database.nls.dateFormat": "YYYY-MM-DD HH24:MI:SS",
     "sqldeveloper.database.nls.timestampFormat": "YYYY-MM-DD HH24:MI:SS.FF",
     "sqldeveloper.database.nls.timestampTZ Format": "YYYY-MM-DD HH24:MI:SS.FF TZH:TZM",
-    "sqldeveloper.format.indentation.identSpaces": 4,
-    "sqldeveloper.sqlHistory.historyLimit": 500,
     "sqldeveloper.telemetry.enabled": false,
     "sqldeveloper.datagrid.fontFamily": "Consolas, 'Courier New', monospace",
-    "sqldeveloper.format.alignment": {
-        "rightAlignQueryKeywords": false,
-        "namedArgumentSeparator": false
-    },
     "window.customMenuBarAltFocus": false,
     "window.menuBarVisibility": "compact",
     "window.density.layout": "compact",
@@ -735,23 +721,18 @@
     "editor.renderWhitespace": "all",
     "editor.showFoldingControls": "always",
     "editor.rulers": [60, 80, 120],
-    "editor.detectIndentation": false,
     "editor.copyWithSyntaxHighlighting": false,
     "editor.mouseWheelZoom": true,
     "search.showLineNumbers": true,
     "problems.visibility": false,
     "git.autofetch": true,
     "git.pruneOnFetch": true,
-    "git.openRepositoryInParentFolders": "never",
     "git.blame.editorDecoration.enabled": false,
     "terminal.integrated.defaultProfile.windows": "Git Bash",
     "terminal.integrated.allowChords": false,
     "terminal.integrated.sendKeybindingsToShell": true,
-    "terminal.integrated.stickyScroll.enabled": false,
     "terminal.integrated.mouseWheelZoom": true,
     "terminal.integrated.enableMultiLinePasteWarning": "never",
-    "terminal.integrated.fontSize": 10,
-    "npm.exclude": "",
     "[plaintext]": {
         "editor.defaultFoldingRangeProvider": "zokugun.explicit-folding",
         "explicitFolding.rules": [
@@ -791,5 +772,6 @@
     },
     "[html]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
-    }
+    },
+    "terminal.integrated.fontSize": 13
 }
