@@ -1,778 +1,770 @@
 {
-    "commands.toggleSettings.showNotification": true,
-    "commands.commands": {
-        "表示.全般": {
-            "nestedItems": {
-                "表示: [右端での折り返し] の設定/解除 【Alt+Z】": {
-                    "command": "editor.action.toggleWordWrap",
-                    "icon": "gear",
-                    "iconColor": "terminal.ansiYellow",
-                    "disableTooltip": true
-                },
-                "表示: エディターの分割": {
-                    "command": "workbench.action.splitEditor",
-                    "icon": "gear",
-                    "iconColor": "terminal.ansiYellow",
-                    "disableTooltip": true,
-                    "hidden": true
-                }
-            }
+  "commands.toggleSettings.showNotification": true,
+  "commands.commands": {
+    "表示.全般": {
+      "nestedItems": {
+        "表示: [右端での折り返し] の設定/解除 【Alt+Z】": {
+          "command": "editor.action.toggleWordWrap",
+          "icon": "gear",
+          "iconColor": "terminal.ansiYellow",
+          "disableTooltip": true
         },
-        "表示.レイアウト": {
-            "nestedItems": {
-                "表示: エディター グループのサイズをリセット 【Ctrl+F13】": {
-                    "command": "workbench.action.evenEditorWidths",
-                    "icon": "layout",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "表示.スクロール": {
-            "nestedItems": {
-                "行の位置: トップ 【Ctrl+F14】": {
-                    "command": "revealLine",
-                    "args": {
-                        "lineNumber": "${lineNumber}",
-                        "at": "top"
-                    },
-                    "icon": "go-to-file",
-                    "iconColor": "terminal.ansiRed",
-                    "disableTooltip": true
-                },
-                "行の位置: センター 【Ctrl+F15】": {
-                    "command": "revealLine",
-                    "args": {
-                        "lineNumber": "${lineNumber}",
-                        "at": "center"
-                    },
-                    "icon": "go-to-file",
-                    "iconColor": "terminal.ansiRed",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "表示.折りたたみ": {
-            "nestedItems": {
-                "選択した項目を除くすべて折りたたみ 【Ctrl+K, Ctrl+-】": {
-                    "command": "editor.foldAllExcept",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "選択した項目を除くすべて展開 【Ctrl+K, Ctrl+=】": {
-                    "command": "editor.unfoldAllExcept",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "すべて折りたたみ 【Ctrl+K, Ctrl+0】": {
-                    "command": "editor.foldAll",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "すべて展開 【Ctrl+K, Ctrl+J】": {
-                    "command": "editor.unfoldAll",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "再帰的に折りたたむ 【Ctrl+K, Ctrl+[】": {
-                    "command": "editor.foldRecursively",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "再帰的に展開する 【Ctrl+K, Ctrl+]】": {
-                    "command": "editor.unfoldRecursively",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "レベル 1 で折りたたむ 【Ctrl+K, Ctrl+1】": {
-                    "command": "editor.foldLevel1",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "レベル 2 で折りたたむ 【Ctrl+K, Ctrl+2】": {
-                    "command": "editor.foldLevel2",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "レベル 3 で折りたたむ 【Ctrl+K, Ctrl+3】": {
-                    "command": "editor.foldLevel3",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "レベル 4 で折りたたむ 【Ctrl+K, Ctrl+4】": {
-                    "command": "editor.foldLevel4",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "レベル 5 で折りたたむ 【Ctrl+K, Ctrl+5】": {
-                    "command": "editor.foldLevel5",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "選択範囲から折りたたみ範囲を作成する 【Ctrl+K, Ctrl+,】": {
-                    "command": "editor.createFoldingRangeFromSelection",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "手動折りたたみ範囲を削除する 【Ctrl+K, Ctrl+.】": {
-                    "command": "editor.removeManualFoldingRanges",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "ファイル.全般": {
-            "nestedItems": {
-                "ファイル: セッションでのアクティブ エディターの読み取り専用の切り替え": {
-                    "command": "workbench.action.files.toggleActiveEditorReadonlyInSession",
-                    "icon": "file-code",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                },
-                "ファイル: すべてのエディターを外観別に表示 【Ctrl+K, Ctrl+P】": {
-                    "command": "workbench.action.showAllEditors",
-                    "icon": "file-code",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                },
-                "問題・警告 表示のON/OFF": {
-                    "command": "commands.toggleSetting",
-                    "args": {
-                        "setting": "problems.visibility",
-                        "value": [false, true]
-                    },
-                    "icon": "file-code",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "ファイル.履歴": {
-            "nestedItems": {
-                "GitHD: View Branch Diff": {
-                    "command": "githd.diffBranch",
-                    "icon": "history",
-                    "iconColor": "terminal.ansiGreen",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "移動.全般": {
-            "nestedItems": {
-                "ブラケットへ移動 【Ctrl+Shift+\\】": {
-                    "command": "editor.action.jumpToBracket",
-                    "icon": "target",
-                    "iconColor": "terminal.ansiBrightYellow",
-                    "disableTooltip": true
-                },
-                "行/列に移動... 【Ctrl+G】": {
-                    "command": "workbench.action.gotoLine",
-                    "icon": "target",
-                    "iconColor": "terminal.ansiBrightYellow",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "移動.履歴": {
-            "nestedItems": {
-                "最後の編集位置へ移動 【Ctrl+K, Ctrl+Q】": {
-                    "command": "workbench.action.navigateToLastEditLocation",
-                    "icon": "rocket",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "前に戻る 【Alt+LeftArrow】": {
-                    "command": "workbench.action.navigateBack",
-                    "icon": "rocket",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "次に進む 【Alt+RightArrow】": {
-                    "command": "workbench.action.navigateForward",
-                    "icon": "rocket",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "[場所の編集] で前に戻る": {
-                    "command": "workbench.action.navigateBackInEditLocations",
-                    "icon": "rocket",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "[場所の編集] で次に進む": {
-                    "command": "workbench.action.navigateForwardInEditLocations",
-                    "icon": "rocket",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "[ナビゲーションの場所] で前に戻る": {
-                    "command": "workbench.action.navigateBackInNavigationLocations",
-                    "icon": "rocket",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "[ナビゲーションの場所] で次に進む": {
-                    "command": "workbench.action.navigateForwardInNavigationLocations",
-                    "icon": "rocket",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "選択.全般": {
-            "nestedItems": {
-                "選択範囲を拡張 【Shift+Alt+RightArrow】": {
-                    "command": "editor.action.smartSelect.expand",
-                    "icon": "selection",
-                    "iconColor": "terminal.ansiRed",
-                    "disableTooltip": true
-                },
-                "選択範囲を縮小 【Shift+Alt+LeftArrow】": {
-                    "command": "editor.action.smartSelect.shrink",
-                    "icon": "selection",
-                    "iconColor": "terminal.ansiRed",
-                    "disableTooltip": true
-                },
-                "列選択モードの切り替え 【Ctrl+F16】": {
-                    "command": "editor.action.toggleColumnSelection",
-                    "icon": "selection",
-                    "iconColor": "terminal.ansiRed",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.削除": {
-            "nestedItems": {
-                "行の削除 【Ctrl+Shift+K】": {
-                    "command": "editor.action.deleteLines",
-                    "icon": "clear-all",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.挿入": {
-            "nestedItems": {
-                "行を上に挿入 【Ctrl+Shift+Enter】": {
-                    "command": "editor.action.insertLineBefore",
-                    "icon": "insert",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                },
-                "行を下に挿入 【Ctrl+Enter】": {
-                    "command": "editor.action.insertLineAfter",
-                    "icon": "insert",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.複製": {
-            "nestedItems": {
-                "行を上へコピー 【Shift+Alt+UpArrow】": {
-                    "command": "editor.action.copyLinesUpAction",
-                    "icon": "clippy",
-                    "iconColor": "terminal.ansiGreen",
-                    "disableTooltip": true
-                },
-                "行を下へコピー 【Shift+Alt+DownArrow】": {
-                    "command": "editor.action.copyLinesDownAction",
-                    "icon": "clippy",
-                    "iconColor": "terminal.ansiGreen",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.移動": {
-            "nestedItems": {
-                "行を上へ移動 【Alt+UpArrow】": {
-                    "command": "editor.action.moveLinesUpAction",
-                    "icon": "go-to-file",
-                    "iconColor": "terminal.ansiYellow",
-                    "disableTooltip": true
-                },
-                "行を下へ移動 【Alt+DownArrow】": {
-                    "command": "editor.action.moveLinesDownAction",
-                    "icon": "go-to-file",
-                    "iconColor": "terminal.ansiYellow",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.置換": {
-            "nestedItems": {
-                "置換 【Ctrl+H】": {
-                    "command": "editor.action.startFindReplaceAction",
-                    "icon": "replace-all",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.インデント": {
-            "nestedItems": {
-                "行のインデント 【Ctrl+]】": {
-                    "command": "editor.action.indentLines",
-                    "icon": "indent",
-                    "iconColor": "terminal.ansiRed",
-                    "disableTooltip": true
-                },
-                "行のインデント解除 【Ctrl+[】": {
-                    "command": "editor.action.outdentLines",
-                    "icon": "indent",
-                    "iconColor": "terminal.ansiRed",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.フォーマット": {
-            "nestedItems": {
-                "ドキュメントのフォーマット 【Shift+Alt+F】": {
-                    "command": "editor.action.formatDocument",
-                    "icon": "code",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "選択範囲のフォーマット 【Ctrl+K, Ctrl+F】": {
-                    "command": "editor.action.formatSelection",
-                    "icon": "code",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                },
-                "Format Selection (SQL Formatter VSCode)": {
-                    "command": "sql-formatter-vscode.format-selection",
-                    "icon": "code",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.コメント": {
-            "nestedItems": {
-                "行コメントの切り替え 【Ctrl+/】": {
-                    "command": "editor.action.commentLine",
-                    "icon": "comment",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                },
-                "ブロック コメントの切り替え 【Shift+Alt+A】": {
-                    "command": "editor.action.blockComment",
-                    "icon": "comment",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.変換": {
-            "nestedItems": {
-                "小文字に変換": {
-                    "command": "editor.action.transformToLowercase",
-                    "icon": "replace",
-                    "iconColor": "terminal.ansiGreen",
-                    "disableTooltip": true
-                },
-                "大文字に変換": {
-                    "command": "editor.action.transformToUppercase",
-                    "icon": "replace",
-                    "iconColor": "terminal.ansiGreen",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.その他": {
-            "nestedItems": {
-                "行をつなげる": {
-                    "command": "editor.action.joinLines",
-                    "icon": "output",
-                    "iconColor": "terminal.ansiBrightYellow",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.Markdown": {
-            "nestedItems": {
-                "目次（TOC）の作成": {
-                    "command": "markdown.extension.toc.create",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "目次（TOC）の更新": {
-                    "command": "markdown.extension.toc.update",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "セクション番号を追加/更新": {
-                    "command": "markdown.extension.toc.addSecNumbers",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "セクション番号の除去": {
-                    "command": "markdown.extension.toc.removeSecNumbers",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "リスト構文のトグル": {
-                    "command": "markdown.extension.editing.toggleList",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "コードブロック構文のトグル": {
-                    "command": "markdown.extension.editing.toggleCodeBlock",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "インラインコード構文のトグル": {
-                    "command": "markdown.extension.editing.toggleCodeSpan",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "Toggle Bold 【Ctrl+B】": {
-                    "command": "markdown.extension.editing.toggleBold",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "Toggle Italic 【Ctrl+I】": {
-                    "command": "markdown.extension.editing.toggleItalic",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "Toggle Strikethrough 【Alt+S】": {
-                    "command": "markdown.extension.editing.toggleStrikethrough",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "Toggle heading (uplevel) 【Ctrl+Shift+]】": {
-                    "command": "markdown.extension.editing.toggleHeadingUp",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "Toggle heading (downlevel) 【Ctrl+Shift+[】": {
-                    "command": "markdown.extension.editing.toggleHeadingDown",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "md2confl: Convert markdown to confluence and Copy to clipboard": {
-                    "command": "extension.md2confl.convert2Clipboard",
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "目次・セクションから除外": {
-                    "command": "editor.action.insertSnippet",
-                    "args": {
-                        "snippet": "<!-- omit from toc -->"
-                    },
-                    "icon": "markdown",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "編集.折りたたみ": {
-            "nestedItems": {
-                "Region folding: Wrap selection with #region tag.": {
-                    "command": "regionfolder.wrapWithRegion",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiRed",
-                    "disableTooltip": true
-                },
-                "Region folding: Delete current #region tags": {
-                    "command": "regionfolder.removeCurrentRegionTags",
-                    "icon": "symbol-class",
-                    "iconColor": "terminal.ansiRed",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "ターミナル.全般": {
-            "nestedItems": {
-                "cygpath: WindowsのパスをUnix形式に変換": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "cygpath -u \"$WIN_PATH\""
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiMagenta",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "ターミナル.検索": {
-            "nestedItems": {
-                "ls: ファイルの一覧表示（ショート版）": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "find $DIR -type f -exec ls -1FA --block-size=M --time-style='+%Y-%m-%dT%H:%M:%S' {} +"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                },
-                "ls: ファイルの一覧表示（ロング版）": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "find $DIR -type f -exec ls -lFA --block-size=M --time-style='+%Y-%m-%dT%H:%M:%S' {} +"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                },
-                "grep: 文字列の一括検索": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "find $DIR \\( -path '.git' $EXCLUDE_PATTERN \\) -prune -o -type f -exec grep -anHPi $SEARCH_PATTERN {} +"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                },
-                "grep: 文字列を抽出し重複削除": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "grep -aP '$SEARCH_PATTERN' $SEARCH_PATH | sed -E 's/^\\s+//;s/\\s+$//' | sort -u"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiCyan",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "ターミナル.比較": {
-            "nestedItems": {
-                "diff: ディレクトリ間の差分比較（Windows）": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "diff -qr -x \"$EXCLUDE_PATTERN\" $(cygpath -u \"$DIR_1\") $(cygpath -u \"$DIR_2\")"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiGreen",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "ターミナル.scp": {
-            "nestedItems": {
-                "scp: リモート→踏み台": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "scp $SRC_PATH $USER@$DEST_HOST:$DEST_PATH"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiYellow",
-                    "disableTooltip": true
-                },
-                "scp: 踏み台→ローカル": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "scp $USER@$SRC_HOST:$SRC_PATH ~/Downloads/"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiYellow",
-                    "disableTooltip": true
-                }
-            }
-        },
-        "ターミナル.ssh": {
-            "nestedItems": {
-                "ssh: 踏み台サーバー": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "ssh $USER@$REMOTE_HOST"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "ssh: リモートサーバー-01": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "ssh $REMOTE_HOST"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                },
-                "ssh: リモートサーバー-02": {
-                    "sequence": [
-                        "workbench.action.terminal.focus",
-                        {
-                            "command": "workbench.action.terminal.sendSequence",
-                            "args": {
-                                "text": "ssh $REMOTE_HOST"
-                            }
-                        }
-                    ],
-                    "icon": "terminal",
-                    "iconColor": "terminal.ansiBlue",
-                    "disableTooltip": true
-                }
-            }
+        "表示: エディターの分割": {
+          "command": "workbench.action.splitEditor",
+          "icon": "gear",
+          "iconColor": "terminal.ansiYellow",
+          "disableTooltip": true,
+          "hidden": true
         }
+      }
     },
-    "favorites.dataLocation": "c:\\Users\\kator\\AppData\\Roaming\\Code\\User\\favorites.user",
-    "githd.blameView.enabled": "disabled",
-    "githd.logView.expressMode": true,
-    "githd.logView.displayExpressStatus": false,
-    "markdowntable.showMenu.csvToTable": true,
-    "java.jdt.ls.java.home": "C:\\Java\\openJdk-25",
-    "gremlins.characters": {
-        "2018": {
-            "level": "none"
-        },
-        "2019": {
-            "level": "none"
+    "表示.レイアウト": {
+      "nestedItems": {
+        "表示: エディター グループのサイズをリセット 【Ctrl+F13】": {
+          "command": "workbench.action.evenEditorWidths",
+          "icon": "layout",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
         }
+      }
     },
-    "sqldeveloper.database.nls.language": "JAPANESE",
-    "sqldeveloper.database.nls.dateLanguage": "JAPANESE",
-    "sqldeveloper.database.nls.sort": "JAPANESE_M",
-    "sqldeveloper.database.nls.territory": "JAPAN",
-    "sqldeveloper.database.nls.dateFormat": "YYYY-MM-DD HH24:MI:SS",
-    "sqldeveloper.database.nls.timestampFormat": "YYYY-MM-DD HH24:MI:SS.FF",
-    "sqldeveloper.database.nls.timestampTZ Format": "YYYY-MM-DD HH24:MI:SS.FF TZH:TZM",
-    "sqldeveloper.telemetry.enabled": false,
-    "sqldeveloper.datagrid.fontFamily": "Consolas, 'Courier New', monospace",
-    "window.customMenuBarAltFocus": false,
-    "window.menuBarVisibility": "compact",
-    "window.density.layout": "compact",
-    "window.density.editorTabHeight": "compact",
-    "workbench.editor.tabActionCloseVisibility": false,
-    "workbench.iconTheme": "vscode-icons",
-    "workbench.activityBar.location": "top",
-    "workbench.tree.renderIndentGuides": "always",
-    "workbench.startupEditor": "none",
-    "files.restoreUndoStack": false,
-    "editor.minimap.enabled": false,
-    "editor.renderWhitespace": "all",
-    "editor.showFoldingControls": "always",
-    "editor.rulers": [60, 80, 120],
-    "editor.copyWithSyntaxHighlighting": false,
-    "editor.mouseWheelZoom": true,
-    "search.showLineNumbers": true,
-    "problems.visibility": false,
-    "git.autofetch": true,
-    "git.pruneOnFetch": true,
-    "git.blame.editorDecoration.enabled": false,
-    "terminal.integrated.defaultProfile.windows": "Git Bash",
-    "terminal.integrated.allowChords": false,
-    "terminal.integrated.sendKeybindingsToShell": true,
-    "terminal.integrated.mouseWheelZoom": true,
-    "terminal.integrated.enableMultiLinePasteWarning": "never",
-    "[plaintext]": {
-        "editor.defaultFoldingRangeProvider": "zokugun.explicit-folding",
-        "explicitFolding.rules": [
+    "表示.スクロール": {
+      "nestedItems": {
+        "行の位置: トップ 【Ctrl+F14】": {
+          "command": "revealLine",
+          "args": {
+            "lineNumber": "${lineNumber}",
+            "at": "top"
+          },
+          "icon": "go-to-file",
+          "iconColor": "terminal.ansiRed",
+          "disableTooltip": true
+        },
+        "行の位置: センター 【Ctrl+F15】": {
+          "command": "revealLine",
+          "args": {
+            "lineNumber": "${lineNumber}",
+            "at": "center"
+          },
+          "icon": "go-to-file",
+          "iconColor": "terminal.ansiRed",
+          "disableTooltip": true
+        }
+      }
+    },
+    "表示.折りたたみ": {
+      "nestedItems": {
+        "選択した項目を除くすべて折りたたみ 【Ctrl+K, Ctrl+-】": {
+          "command": "editor.foldAllExcept",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "選択した項目を除くすべて展開 【Ctrl+K, Ctrl+=】": {
+          "command": "editor.unfoldAllExcept",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "すべて折りたたみ 【Ctrl+K, Ctrl+0】": {
+          "command": "editor.foldAll",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "すべて展開 【Ctrl+K, Ctrl+J】": {
+          "command": "editor.unfoldAll",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "再帰的に折りたたむ 【Ctrl+K, Ctrl+[】": {
+          "command": "editor.foldRecursively",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "再帰的に展開する 【Ctrl+K, Ctrl+]】": {
+          "command": "editor.unfoldRecursively",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "レベル 1 で折りたたむ 【Ctrl+K, Ctrl+1】": {
+          "command": "editor.foldLevel1",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "レベル 2 で折りたたむ 【Ctrl+K, Ctrl+2】": {
+          "command": "editor.foldLevel2",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "レベル 3 で折りたたむ 【Ctrl+K, Ctrl+3】": {
+          "command": "editor.foldLevel3",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "レベル 4 で折りたたむ 【Ctrl+K, Ctrl+4】": {
+          "command": "editor.foldLevel4",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "レベル 5 で折りたたむ 【Ctrl+K, Ctrl+5】": {
+          "command": "editor.foldLevel5",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "選択範囲から折りたたみ範囲を作成する 【Ctrl+K, Ctrl+,】": {
+          "command": "editor.createFoldingRangeFromSelection",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "手動折りたたみ範囲を削除する 【Ctrl+K, Ctrl+.】": {
+          "command": "editor.removeManualFoldingRanges",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        }
+      }
+    },
+    "ファイル.全般": {
+      "nestedItems": {
+        "ファイル: セッションでのアクティブ エディターの読み取り専用の切り替え": {
+          "command": "workbench.action.files.toggleActiveEditorReadonlyInSession",
+          "icon": "file-code",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        },
+        "ファイル: すべてのエディターを外観別に表示 【Ctrl+K, Ctrl+P】": {
+          "command": "workbench.action.showAllEditors",
+          "icon": "file-code",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        },
+        "問題・警告 表示のON/OFF": {
+          "command": "commands.toggleSetting",
+          "args": {
+            "setting": "problems.visibility",
+            "value": [false, true]
+          },
+          "icon": "file-code",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        }
+      }
+    },
+    "ファイル.履歴": {
+      "nestedItems": {
+        "GitHD: View Branch Diff": {
+          "command": "githd.diffBranch",
+          "icon": "history",
+          "iconColor": "terminal.ansiGreen",
+          "disableTooltip": true
+        }
+      }
+    },
+    "移動.全般": {
+      "nestedItems": {
+        "ブラケットへ移動 【Ctrl+Shift+\\】": {
+          "command": "editor.action.jumpToBracket",
+          "icon": "target",
+          "iconColor": "terminal.ansiBrightYellow",
+          "disableTooltip": true
+        },
+        "行/列に移動... 【Ctrl+G】": {
+          "command": "workbench.action.gotoLine",
+          "icon": "target",
+          "iconColor": "terminal.ansiBrightYellow",
+          "disableTooltip": true
+        }
+      }
+    },
+    "移動.履歴": {
+      "nestedItems": {
+        "最後の編集位置へ移動 【Ctrl+K, Ctrl+Q】": {
+          "command": "workbench.action.navigateToLastEditLocation",
+          "icon": "rocket",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "前に戻る 【Alt+LeftArrow】": {
+          "command": "workbench.action.navigateBack",
+          "icon": "rocket",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "次に進む 【Alt+RightArrow】": {
+          "command": "workbench.action.navigateForward",
+          "icon": "rocket",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "[場所の編集] で前に戻る": {
+          "command": "workbench.action.navigateBackInEditLocations",
+          "icon": "rocket",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "[場所の編集] で次に進む": {
+          "command": "workbench.action.navigateForwardInEditLocations",
+          "icon": "rocket",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "[ナビゲーションの場所] で前に戻る": {
+          "command": "workbench.action.navigateBackInNavigationLocations",
+          "icon": "rocket",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "[ナビゲーションの場所] で次に進む": {
+          "command": "workbench.action.navigateForwardInNavigationLocations",
+          "icon": "rocket",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        }
+      }
+    },
+    "選択.全般": {
+      "nestedItems": {
+        "選択範囲を拡張 【Shift+Alt+RightArrow】": {
+          "command": "editor.action.smartSelect.expand",
+          "icon": "selection",
+          "iconColor": "terminal.ansiRed",
+          "disableTooltip": true
+        },
+        "選択範囲を縮小 【Shift+Alt+LeftArrow】": {
+          "command": "editor.action.smartSelect.shrink",
+          "icon": "selection",
+          "iconColor": "terminal.ansiRed",
+          "disableTooltip": true
+        },
+        "列選択モードの切り替え 【Ctrl+F16】": {
+          "command": "editor.action.toggleColumnSelection",
+          "icon": "selection",
+          "iconColor": "terminal.ansiRed",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.削除": {
+      "nestedItems": {
+        "行の削除 【Ctrl+Shift+K】": {
+          "command": "editor.action.deleteLines",
+          "icon": "clear-all",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.挿入": {
+      "nestedItems": {
+        "行を上に挿入 【Ctrl+Shift+Enter】": {
+          "command": "editor.action.insertLineBefore",
+          "icon": "insert",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        },
+        "行を下に挿入 【Ctrl+Enter】": {
+          "command": "editor.action.insertLineAfter",
+          "icon": "insert",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.複製": {
+      "nestedItems": {
+        "行を上へコピー 【Shift+Alt+UpArrow】": {
+          "command": "editor.action.copyLinesUpAction",
+          "icon": "clippy",
+          "iconColor": "terminal.ansiGreen",
+          "disableTooltip": true
+        },
+        "行を下へコピー 【Shift+Alt+DownArrow】": {
+          "command": "editor.action.copyLinesDownAction",
+          "icon": "clippy",
+          "iconColor": "terminal.ansiGreen",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.移動": {
+      "nestedItems": {
+        "行を上へ移動 【Alt+UpArrow】": {
+          "command": "editor.action.moveLinesUpAction",
+          "icon": "go-to-file",
+          "iconColor": "terminal.ansiYellow",
+          "disableTooltip": true
+        },
+        "行を下へ移動 【Alt+DownArrow】": {
+          "command": "editor.action.moveLinesDownAction",
+          "icon": "go-to-file",
+          "iconColor": "terminal.ansiYellow",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.置換": {
+      "nestedItems": {
+        "置換 【Ctrl+H】": {
+          "command": "editor.action.startFindReplaceAction",
+          "icon": "replace-all",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.インデント": {
+      "nestedItems": {
+        "行のインデント 【Ctrl+]】": {
+          "command": "editor.action.indentLines",
+          "icon": "indent",
+          "iconColor": "terminal.ansiRed",
+          "disableTooltip": true
+        },
+        "行のインデント解除 【Ctrl+[】": {
+          "command": "editor.action.outdentLines",
+          "icon": "indent",
+          "iconColor": "terminal.ansiRed",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.フォーマット": {
+      "nestedItems": {
+        "ドキュメントのフォーマット 【Shift+Alt+F】": {
+          "command": "editor.action.formatDocument",
+          "icon": "code",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "選択範囲のフォーマット 【Ctrl+K, Ctrl+F】": {
+          "command": "editor.action.formatSelection",
+          "icon": "code",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        },
+        "Format Selection (SQL Formatter VSCode)": {
+          "command": "sql-formatter-vscode.format-selection",
+          "icon": "code",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.コメント": {
+      "nestedItems": {
+        "行コメントの切り替え 【Ctrl+/】": {
+          "command": "editor.action.commentLine",
+          "icon": "comment",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        },
+        "ブロック コメントの切り替え 【Shift+Alt+A】": {
+          "command": "editor.action.blockComment",
+          "icon": "comment",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.変換": {
+      "nestedItems": {
+        "小文字に変換": {
+          "command": "editor.action.transformToLowercase",
+          "icon": "replace",
+          "iconColor": "terminal.ansiGreen",
+          "disableTooltip": true
+        },
+        "大文字に変換": {
+          "command": "editor.action.transformToUppercase",
+          "icon": "replace",
+          "iconColor": "terminal.ansiGreen",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.その他": {
+      "nestedItems": {
+        "行をつなげる": {
+          "command": "editor.action.joinLines",
+          "icon": "output",
+          "iconColor": "terminal.ansiBrightYellow",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.Markdown": {
+      "nestedItems": {
+        "目次（TOC）の作成": {
+          "command": "markdown.extension.toc.create",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "目次（TOC）の更新": {
+          "command": "markdown.extension.toc.update",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "セクション番号を追加/更新": {
+          "command": "markdown.extension.toc.addSecNumbers",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "セクション番号の除去": {
+          "command": "markdown.extension.toc.removeSecNumbers",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "リスト構文のトグル": {
+          "command": "markdown.extension.editing.toggleList",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "コードブロック構文のトグル": {
+          "command": "markdown.extension.editing.toggleCodeBlock",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "インラインコード構文のトグル": {
+          "command": "markdown.extension.editing.toggleCodeSpan",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "Toggle Bold 【Ctrl+B】": {
+          "command": "markdown.extension.editing.toggleBold",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "Toggle Italic 【Ctrl+I】": {
+          "command": "markdown.extension.editing.toggleItalic",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "Toggle Strikethrough 【Alt+S】": {
+          "command": "markdown.extension.editing.toggleStrikethrough",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "Toggle heading (uplevel) 【Ctrl+Shift+]】": {
+          "command": "markdown.extension.editing.toggleHeadingUp",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "Toggle heading (downlevel) 【Ctrl+Shift+[】": {
+          "command": "markdown.extension.editing.toggleHeadingDown",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "md2confl: Convert markdown to confluence and Copy to clipboard": {
+          "command": "extension.md2confl.convert2Clipboard",
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "目次・セクションから除外": {
+          "command": "editor.action.insertSnippet",
+          "args": {
+            "snippet": "<!-- omit from toc -->"
+          },
+          "icon": "markdown",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        }
+      }
+    },
+    "編集.折りたたみ": {
+      "nestedItems": {
+        "Region folding: Wrap selection with #region tag.": {
+          "command": "regionfolder.wrapWithRegion",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiRed",
+          "disableTooltip": true
+        },
+        "Region folding: Delete current #region tags": {
+          "command": "regionfolder.removeCurrentRegionTags",
+          "icon": "symbol-class",
+          "iconColor": "terminal.ansiRed",
+          "disableTooltip": true
+        }
+      }
+    },
+    "ターミナル.全般": {
+      "nestedItems": {
+        "cygpath: WindowsのパスをUnix形式に変換": {
+          "sequence": [
+            "workbench.action.terminal.focus",
             {
-                "begin": "{{{",
-                "end": "}}}"
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "cygpath -u \"$WIN_PATH\""
+              }
             }
-        ]
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
+        }
+      }
     },
-    "[markdown]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode",
-        "editor.wordWrap": "off"
+    "ターミナル.検索": {
+      "nestedItems": {
+        "ls: ファイルの一覧表示（ショート版）": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "find $DIR -type f -exec ls -1FA --block-size=M --time-style='+%Y-%m-%dT%H:%M:%S' {} +"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        },
+        "ls: ファイルの一覧表示（ロング版）": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "find $DIR -type f -exec ls -lFA --block-size=M --time-style='+%Y-%m-%dT%H:%M:%S' {} +"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        },
+        "grep: 文字列の一括検索": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "find $DIR \\( -path '.git' $EXCLUDE_PATTERN \\) -prune -o -type f -exec grep -anHPi $SEARCH_PATTERN {} +"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        },
+        "grep: 文字列を抽出し重複削除": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "grep -aP '$SEARCH_PATTERN' $SEARCH_PATH | sed -E 's/^\\s+//;s/\\s+$//' | sort -u"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
+        }
+      }
     },
-    "[css]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "ターミナル.比較": {
+      "nestedItems": {
+        "diff: ディレクトリ間の差分比較（Windows）": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "diff -qr -x \"$EXCLUDE_PATTERN\" $(cygpath -u \"$DIR_1\") $(cygpath -u \"$DIR_2\")"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiGreen",
+          "disableTooltip": true
+        }
+      }
     },
-    "[javascript]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "ターミナル.scp": {
+      "nestedItems": {
+        "scp: リモート→踏み台": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "scp $SRC_PATH $USER@$DEST_HOST:$DEST_PATH"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiYellow",
+          "disableTooltip": true
+        },
+        "scp: 踏み台→ローカル": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "scp $USER@$SRC_HOST:$SRC_PATH ~/Downloads/"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiYellow",
+          "disableTooltip": true
+        }
+      }
     },
-    "[json]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
-    },
-    "[jsonc]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
-    },
-    "[xml]": {
-        "editor.defaultFormatter": "redhat.vscode-xml"
-    },
-    "[sql]": {
-        "editor.defaultFormatter": "ReneSaarsoo.sql-formatter-vsc"
-    },
-    "[oracle-sql]": {
-        "editor.defaultFormatter": "Oracle.sql-developer"
-    },
-    "[groovy]": {
-        "editor.defaultFormatter": "NicolasVuillamy.vscode-groovy-lint"
-    },
-    "[html]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode"
-    },
-    "terminal.integrated.fontSize": 13,
-    "gitTreeCompare.diffMode": "full"
+    "ターミナル.ssh": {
+      "nestedItems": {
+        "ssh: 踏み台サーバー": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "ssh $USER@$REMOTE_HOST"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "ssh: リモートサーバー-01": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "ssh $REMOTE_HOST"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        },
+        "ssh: リモートサーバー-02": {
+          "sequence": [
+            "workbench.action.terminal.focus",
+            {
+              "command": "workbench.action.terminal.sendSequence",
+              "args": {
+                "text": "ssh $REMOTE_HOST"
+              }
+            }
+          ],
+          "icon": "terminal",
+          "iconColor": "terminal.ansiBlue",
+          "disableTooltip": true
+        }
+      }
+    }
+  },
+  "[plaintext]": {
+    "editor.defaultFoldingRangeProvider": "zokugun.explicit-folding",
+    "explicitFolding.rules": [
+      {
+        "begin": "{{{",
+        "end": "}}}"
+      }
+    ]
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.wordWrap": "off"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[xml]": {
+    "editor.defaultFormatter": "redhat.vscode-xml"
+  },
+  "[sql]": {
+    "editor.defaultFormatter": "ReneSaarsoo.sql-formatter-vsc"
+  },
+  "[oracle-sql]": {
+    "editor.defaultFormatter": "Oracle.sql-developer"
+  },
+  "[groovy]": {
+    "editor.defaultFormatter": "NicolasVuillamy.vscode-groovy-lint"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "favorites.dataLocation": "c:\\Users\\kator\\AppData\\Roaming\\Code\\User\\favorites.user",
+  "gitTreeCompare.diffMode": "full",
+  "githd.blameView.enabled": "disabled",
+  "githd.logView.expressMode": true,
+  "githd.logView.displayExpressStatus": false,
+  "markdowntable.showMenu.csvToTable": true,
+  "java.jdt.ls.java.home": "C:\\Java\\openJdk-25",
+  "sqldeveloper.database.nls.language": "JAPANESE",
+  "sqldeveloper.database.nls.dateLanguage": "JAPANESE",
+  "sqldeveloper.database.nls.sort": "JAPANESE_M",
+  "sqldeveloper.database.nls.territory": "JAPAN",
+  "sqldeveloper.database.nls.dateFormat": "YYYY-MM-DD HH24:MI:SS",
+  "sqldeveloper.database.nls.timestampFormat": "YYYY-MM-DD HH24:MI:SS.FF",
+  "sqldeveloper.database.nls.timestampTZ Format": "YYYY-MM-DD HH24:MI:SS.FF TZH:TZM",
+  "sqldeveloper.telemetry.enabled": false,
+  "sqldeveloper.datagrid.fontFamily": "Consolas, 'Courier New', monospace",
+  "window.customMenuBarAltFocus": false,
+  "window.menuBarVisibility": "compact",
+  "window.density.layout": "compact",
+  "window.density.editorTabHeight": "compact",
+  "workbench.editor.tabActionCloseVisibility": false,
+  "workbench.iconTheme": "vscode-icons",
+  "workbench.activityBar.location": "top",
+  "workbench.tree.renderIndentGuides": "always",
+  "workbench.startupEditor": "none",
+  "files.restoreUndoStack": false,
+  "problems.visibility": false,
+  "editor.minimap.enabled": false,
+  "editor.renderWhitespace": "all",
+  "editor.showFoldingControls": "always",
+  "editor.rulers": [60, 80, 120],
+  "editor.copyWithSyntaxHighlighting": false,
+  "editor.mouseWheelZoom": true,
+  "search.showLineNumbers": true,
+  "git.autofetch": true,
+  "git.pruneOnFetch": true,
+  "git.blame.editorDecoration.enabled": false,
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.allowChords": false,
+  "terminal.integrated.sendKeybindingsToShell": true,
+  "terminal.integrated.mouseWheelZoom": true,
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "terminal.integrated.fontSize": 12
 }
