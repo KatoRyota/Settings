@@ -157,6 +157,12 @@
           "icon": "file-code",
           "iconColor": "terminal.ansiCyan",
           "disableTooltip": true
+        },
+        "markdownlint: Toggle linting on/off (temporarily)": {
+          "command": "markdownlint.toggleLinting",
+          "icon": "file-code",
+          "iconColor": "terminal.ansiCyan",
+          "disableTooltip": true
         }
       }
     },
