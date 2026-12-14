@@ -696,7 +696,6 @@
   "[html]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-  "favorites.dataLocation": "c:\\Users\\kator\\AppData\\Roaming\\Code\\User\\favorites.user",
   "favorites.disablePreviewWarning": false,
   "gitTreeCompare.diffMode": "full",
   "githd.blameView.enabled": "disabled",
