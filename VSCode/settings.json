@@ -30,7 +30,7 @@
     },
     "表示.スクロール": {
       "nestedItems": {
-        "行の位置: トップ 【Ctrl+F14】": {
+        "行の位置: トップ": {
           "command": "revealLine",
           "args": {
             "lineNumber": "${lineNumber}",
@@ -40,7 +40,7 @@
           "iconColor": "terminal.ansiRed",
           "disableTooltip": true
         },
-        "行の位置: センター 【Ctrl+F15】": {
+        "行の位置: センター": {
           "command": "revealLine",
           "args": {
             "lineNumber": "${lineNumber}",

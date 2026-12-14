@@ -14,11 +14,11 @@
     },
     {
         "key": "ctrl+shift+alt+i",
-        "command": "行の位置: センター 【Ctrl+F15】"
+        "command": "行の位置: トップ"
     },
     {
         "key": "ctrl+shift+alt+o",
-        "command": "行の位置: トップ 【Ctrl+F14】"
+        "command": "行の位置: センター"
     },
     {
         "key": "ctrl+shift+alt+p",
