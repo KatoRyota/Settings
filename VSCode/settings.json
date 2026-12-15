@@ -729,6 +729,9 @@
   "workbench.tree.renderIndentGuides": "always",
   "workbench.startupEditor": "none",
   "files.restoreUndoStack": false,
+  "files.exclude": {
+    "**/.git": false
+  },
   "problems.visibility": false,
   "editor.minimap.enabled": false,
   "editor.renderWhitespace": "all",
