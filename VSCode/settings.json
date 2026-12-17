@@ -530,6 +530,12 @@
           "icon": "terminal",
           "iconColor": "terminal.ansiMagenta",
           "disableTooltip": true
+        },
+        "ターミナル: ターミナルを新しいウィンドウに移動": {
+          "command": "workbench.action.terminal.moveIntoNewWindow",
+          "icon": "terminal",
+          "iconColor": "terminal.ansiMagenta",
+          "disableTooltip": true
         }
       }
     },
