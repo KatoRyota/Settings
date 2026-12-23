@@ -751,6 +751,7 @@
   "editor.rulers": [60, 80, 120],
   "editor.copyWithSyntaxHighlighting": false,
   "editor.mouseWheelZoom": true,
+  "editor.wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?、。！？「」『』（）・；：",
   "search.showLineNumbers": true,
   "git.autofetch": true,
   "git.pruneOnFetch": true,
