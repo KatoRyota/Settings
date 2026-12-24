@@ -731,6 +731,9 @@
   "sqldeveloper.database.nls.timestampTZ Format": "YYYY-MM-DD HH24:MI:SS.FF TZH:TZM",
   "sqldeveloper.telemetry.enabled": false,
   "sqldeveloper.datagrid.fontFamily": "Consolas, 'Courier New', monospace",
+  "git.autofetch": true,
+  "git.pruneOnFetch": true,
+  "git.blame.editorDecoration.enabled": false,
   "window.customMenuBarAltFocus": false,
   "window.menuBarVisibility": "compact",
   "window.density.layout": "compact",
@@ -751,15 +754,13 @@
   "editor.rulers": [60, 80, 120],
   "editor.copyWithSyntaxHighlighting": false,
   "editor.mouseWheelZoom": true,
-  "editor.wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?、。！？「」『』（）・；：",
+  "editor.wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?‘～！＠＃＄％＾＆＊（）ー＿＝＋「｛」｝￥｜；：’”、＜。＞・？／→⇒　",
   "search.showLineNumbers": true,
-  "git.autofetch": true,
-  "git.pruneOnFetch": true,
-  "git.blame.editorDecoration.enabled": false,
   "terminal.integrated.defaultProfile.windows": "Git Bash",
   "terminal.integrated.allowChords": false,
   "terminal.integrated.sendKeybindingsToShell": true,
   "terminal.integrated.mouseWheelZoom": true,
   "terminal.integrated.enableMultiLinePasteWarning": "never",
-  "terminal.integrated.fontSize": 12
+  "terminal.integrated.fontSize": 12,
+  "terminal.integrated.wordSeparators": " ()[]{}',\"`─‘’“”|‘～！＠＃＄％＾＆＊（）ー＿＝＋「｛」｝￥｜；：’”、＜。＞・？／→⇒　"
 }
