@@ -119,5 +119,15 @@
     {
         "key": "ctrl+k ctrl+p",
         "command": "-workbench.action.showAllEditors"
+    },
+    {
+        "key": "ctrl+shift+enter",
+        "command": "-markdown-preview-enhanced.runAllCodeChunks",
+        "when": "editorFocus && editorLangId =~ /^(markdown|quarto|prompt|instructions|chatagent|skill)$/ || editorFocus && resourceExtname =~ /\\.(md|markdown|mdown|mkdn|mkd|rmd|qmd|mdx)$/"
+    },
+    {
+        "key": "ctrl+shift+enter",
+        "command": "-sqldeveloper.worksheet.runInSQLcl",
+        "when": "editorTextFocus && sqldeveloper.activeEditorType == 'sqlWorksheet' && sqldeveloper.worksheet.activeWorksheetId not in 'sqldeveloper.worksheet.busyWorksheetIds'"
     }
 ]
