@@ -47,7 +47,7 @@
     "providers": {
         "ollama": {
             "settings": {
-                "headerTimeout": 600000,
+                "headerTimeout": 3000000,
                 "chunkTimeout": false
             }
         }
