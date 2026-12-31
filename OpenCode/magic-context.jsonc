@@ -1,16 +1,14 @@
 {
-    "$schema": "https://raw.githubusercontent.com/cortexkit/magic-context/master/assets/magic-context.schema.json",
-    "language": "ja",
-    "historian": {
-        "opencode": {
-            "model": "ollama/gemma4:e4b",
-            "variant": "nothink"
-        }
+  "$schema": "https://raw.githubusercontent.com/cortexkit/magic-context/master/assets/magic-context.schema.json",
+  "language": "ja",
+  "historian": {
+    "opencode": {
+      "model": "ollama/gemma4:e4b",
     },
-    "dreamer": {
-        "opencode": {
-            "model": "ollama/gemma4:e4b",
-            "variant": "nothink"
-        }
-    }
+  },
+  "dreamer": {
+    "opencode": {
+      "model": "ollama/gemma4:e4b",
+    },
+  },
 }
