@@ -21,7 +21,7 @@
     { "action": "plugin.use", "resource": "*", "effect": "allow" },
   ],
   "permission": [
-    { "action": "external_directory", "resource": "*", "effect": "ask" },
+    { "action": "external_directory", "resource": "~/.opencode/plan", "effect": "ask" },
     { "action": "read", "resource": "*", "effect": "ask" },
     { "action": "edit", "resource": "*", "effect": "ask" },
     { "action": "glob", "resource": "*", "effect": "ask" },
